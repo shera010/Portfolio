@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Darden iKitchen case study</title>
+<meta name="description" content="How Dilsher Singh Dhanju designed iKitchen, an offline-first iPad inventory app that saved Darden managers 30 to 45 minutes a count.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Darden iKitchen case study">
+<meta property="og:description" content="How Dilsher Singh Dhanju designed iKitchen, an offline-first iPad inventory app that saved Darden managers 30 to 45 minutes a count.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff">
+<!-- <link rel="canonical" href="https://[Dilsher's domain]/"> : add once the site has its own domain -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400..700&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #ffffff; --p-surface: #f1f4fa; --p-ink: #0b1430; --p-muted: #636c81;
+  --p-accent: #1f5bec; --p-accent-ink: #ffffff; --p-action: #1f5bec; --p-action-ink: #ffffff;
+  --p-inv-bg: #0b1430; --p-inv-surface: #18223d; --p-inv-ink: #ffffff; --p-inv-muted: #979dab;
+  --p-inv-accent: #ffffff; --p-inv-accent-ink: #0b1430; --p-inv-action: #ffffff; --p-inv-action-ink: #0b1430;
+  --font-display: "Literata", Georgia, serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.026em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+
+<style>
+  /* browser surfaces in the page's own colours */
+  ::selection { background: color-mix(in oklab, var(--p-accent) 22%, white); color: var(--p-ink); }
+  html { accent-color: var(--p-accent); caret-color: var(--p-accent); scrollbar-color: color-mix(in oklab, var(--p-ink) 28%, white) transparent; }
+  /* work diagrams and screens sit whole on the light surface inside their frame, never cropped */
+  .frame > .frame__img.is-whole { object-fit: contain; padding: var(--s-6); background: var(--p-surface); }
+  .shot { max-width: 100%; position: relative; border-radius: var(--r-lg); overflow: hidden; background: var(--p-surface); }
+  .shot > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: var(--s-6); }
+  .case-rows .rows__value { color: var(--muted); }
+  .lede { font-size: var(--t-lead); line-height: 1.5; max-width: 52ch; }
+  .tile__media { border: 1px solid color-mix(in oklab, var(--p-ink) 8%, transparent); }
+  #work .tile { --tile-ratio: 1 / 1; }
+  @media (max-width: 639px) { #experience .frame--fill { height: auto; aspect-ratio: 2 / 1; flex: none; } #experience .rows > li > p { display: none; } }
+  .note { font-size: 14px; color: var(--muted); max-width: 70ch; }
+  @media (max-width: 639px) {
+    .shot.fill { min-height: 220px; }
+    .shot > img, .frame > .frame__img.is-whole { padding: var(--s-4); }
+  }
+</style>
+</head>
+<body>
+<!-- type: service; a case study page built from the landing page's system (hero split, nav nav-mega, close close-type, footer footer-columns, rhythm space, buttons block) -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="index.html"><span class="mark" data-mark="arc" aria-hidden="true"></span>Dilsher Singh Dhanju</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="index.html#work">Work <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-4">
+              <p class="t-label">Case studies</p>
+              <a href="patient-prime.html">Patient Prime<span>Patient record for critical care</span></a><a href="darden-ikitchen.html">Darden iKitchen<span>Restaurant inventory on iPad</span></a><a href="care.html">CARE<span>Insurance claims rules engine</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="index.html#process">
+              <div class="panel"><img class="frame__img" src="img/pp-research.jpg" alt="A research wall of sticky notes grouped by patient problems" loading="lazy"></div>
+              <span class="t-card">How I work</span>
+              <span class="t-small muted">Discover, define, design</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="index.html#process">Process</a></div>
+      <div class="nav__item"><a class="nav__link" href="index.html#experience">Experience</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:shera010@gmail.com?subject=Hello%20Dilsher">Email Dilsher</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <h1 id="hero-h">Darden iKitchen inventory app</h1>
+        <p class="hero__lead">An offline-first iPad app for the managers of Darden&rsquo;s restaurants, who count up to 10,000 stock items at the end of each month.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:shera010@gmail.com?subject=Hello%20Dilsher">Email Dilsher<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="care.html">See CARE</a></div>
+        <dl class="hero-facts"><div><dt>Client</dt><dd>Darden</dd></div><div><dt>Domain</dt><dd>Food supply chain</dd></div><div><dt>Platform</dt><dd>iOS, iPad</dd></div></dl>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="img/dk-cover.jpg" alt="The Darden logo on a red wall of restaurant photographs" fetchpriority="high" data-source="client" data-subject="Darden iKitchen case study cover">
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="brief" aria-labelledby="brief-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="brief-h">The brief and the goals</h2><p>Darden runs more than 1,800 restaurants. The month-end count was paper, then typing.</p></div>
+      <div class="grid grid--top fill">
+        <div class="span-5 stack-6"><ul class="rows"><li><span class="rows__name">Business goal</span><p>Cut the time managers spend counting and move to a digital inventory process.</p></li><li><span class="rows__name">User goal</span><p>Enter the count easily, see past records and coordinate with the other managers.</p></li><li><span class="rows__name">Estimate before design</span><p>Screen counts, design effort and resource loading agreed up front.</p></li></ul></div>
+        <div class="shot frame span-6 start-7" style="aspect-ratio: 2028 / 735"><img class="frame__img is-whole" src="img/dk-estimate.jpg" alt="UX estimation sheets: screens by complexity, design effort and resource loading" loading="lazy" data-source="client"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="research" aria-labelledby="research-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="research-h">A day in the storeroom</h2><p>Our on-site team shadowed managers at an Olive Garden in Arden, North Carolina, through a full month-end count.</p></div>
+      <div class="grid grid--top fill">
+        <div class="span-5 stack-6"><ul class="rows"><li><span class="rows__name">It has to work offline</span><p>Storerooms and walk-in coolers have no reliable Wi-Fi.</p></li><li><span class="rows__name">Roles are set each morning</span><p>Managers split storage areas between them at the start of the day.</p></li><li><span class="rows__name">Terms stay the same</span><p>Users know the current system well, so its words carry over.</p></li></ul></div>
+        <div class="frame frame--photo frame--fill span-6 start-7"><img class="frame__img" src="img/dk-shadow-b.jpg" alt="A restaurant manager checking a box of stock in the walk-in cooler" loading="lazy" data-source="client"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="persona" aria-labelledby="persona-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="persona-h">Persona and pain points</h2><p>A restaurant manager whose month-end count runs through paper sheets and a back-office portal.</p></div>
+      <div class="grid grid--top fill">
+        <div class="span-5 stack-6"><ul class="rows"><li><span class="rows__name">Paper count sheets</span><p>Printing sheets, counting by hand, then typing every figure back in.</p></li><li><span class="rows__name">No view of who counts what</span><p>Nobody knows which manager has which storage area.</p></li><li><span class="rows__name">A morning meeting every day</span><p>Only to hand out roles that the app could assign.</p></li></ul></div>
+        <div class="shot frame span-6 start-7" style="aspect-ratio: 1320 / 752"><img class="frame__img is-whole" src="img/dk-persona.jpg" alt="Persona of a restaurant manager with her month-end journey and emotions" loading="lazy" data-source="client"></div>
+      </div>
+    </div>
+  </section>
+  <section class="section" id="sitemap" aria-labelledby="sitemap-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="sitemap-h">Sitemap of the counting app</h2><p>Two jobs, parpull counts and inventory counts, each with counts in progress, new counts and count sheets.</p></div>
+      <div class="shot fill frame"><img class="frame__img is-whole" src="img/dk-sitemap.jpg" alt="Sitemap: count on-hand parpull items and count inventory items, notifications, profile and help" loading="lazy" data-source="client"></div>
+    </div>
+  </section>
+  <section class="section" id="design" aria-labelledby="design-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="design-h">Wireframes to high-fidelity iPad screens</h2><p>Every count screen was wireframed first, then designed in the brand&rsquo;s red with a number pad for fast entry.</p></div>
+      <div class="shot fill frame"><img class="frame__img is-whole" src="img/dk-hifi.jpg" alt="iKitchen high-fidelity iPad screens in perspective: sign-in, inventory list and count entry" loading="lazy" data-source="client"></div>
+    </div>
+  </section>
+  <section class="section" id="outcome" aria-labelledby="outcome-h">
+    <div class="wrap">
+      <div class="section-head"><h2 id="outcome-h">Outcome: 30 to 45 minutes saved a count</h2><p>From the phase 1 user acceptance test.</p></div>
+      <div class="grid grid--top fill">
+        <div class="span-5 stack-6"><ul class="rows"><li><span class="rows__name">Faster counts</span><p>Users finished the count 30 to 45 minutes sooner, time back for other restaurant work.</p></li><li><span class="rows__name">What I learned</span><p>Redesigning a system people have used for years changes the problem. The new screens had to stay familiar.</p></li><li><span class="rows__name">What I would do again</span><p>Run more interactive sessions with users on the prototype, earlier.</p></li></ul></div>
+        <div class="frame frame--photo frame--fill span-6 start-7"><img class="frame__img" src="img/dk-scenarios.jpg" alt="Workshop boards of sticky notes mapping the count scenarios" loading="lazy" data-source="client"></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Next case study: CARE</h2>
+        <p>From a claims rules engine for a health insurer. <a class="link" href="care.html">See CARE</a>.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:shera010@gmail.com?subject=Hello%20Dilsher">Email Dilsher<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="index.html"><span class="mark" data-mark="arc" aria-hidden="true"></span>Dilsher Singh Dhanju</a>
+          <p class="footer__lede">Senior UX designer for enterprise products, in Canada.</p>
+        </div>
+        <div class="span-3 start-7 footer__col"><h3>Case studies</h3><ul><li><a href="patient-prime.html">Patient Prime</a></li><li><a href="darden-ikitchen.html">Darden iKitchen</a></li><li><a href="care.html">CARE</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Profile</h3><ul><li><a href="index.html#process">Process</a></li><li><a href="index.html#experience">Experience</a></li><li><a href="https://www.linkedin.com/in/dilsherdhanju">LinkedIn</a></li><li><a href="mailto:shera010@gmail.com">shera010@gmail.com</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Dilsher Singh Dhanju</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="mailto:shera010@gmail.com?subject=Hello%20Dilsher">Email Dilsher</a>
+</nav>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>

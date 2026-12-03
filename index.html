@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en" data-type="service" data-radius="soft" data-buttons="block" data-motion>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dilsher Singh Dhanju Portfolio</title>
+<meta name="description" content="Portfolio of a senior UX designer with ten years on healthcare, restaurant inventory and insurance systems, with three case studies.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dilsher Singh Dhanju Portfolio">
+<meta property="og:description" content="Portfolio of a senior UX designer with ten years on healthcare, restaurant inventory and insurance systems, with three case studies.">
+<meta property="og:image" content="share.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#ffffff">
+<!-- <link rel="canonical" href="https://[Dilsher's domain]/"> : add once the site has its own domain -->
+<meta name="site-kind" content="other">
+<meta name="page-type" content="service">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400..700&family=Figtree:wght@400..600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/system.css">
+<link rel="stylesheet" href="assets/ui/cards.css">
+<link rel="stylesheet" href="assets/motion/motion.css">
+<link rel="stylesheet" href="assets/layout/layout.css">
+<style>
+:root {
+  --p-bg: #ffffff; --p-surface: #f1f4fa; --p-ink: #0b1430; --p-muted: #636c81;
+  --p-accent: #1f5bec; --p-accent-ink: #ffffff; --p-action: #1f5bec; --p-action-ink: #ffffff;
+  --p-inv-bg: #0b1430; --p-inv-surface: #18223d; --p-inv-ink: #ffffff; --p-inv-muted: #979dab;
+  --p-inv-accent: #ffffff; --p-inv-accent-ink: #0b1430; --p-inv-action: #ffffff; --p-inv-action-ink: #0b1430;
+  --font-display: "Literata", Georgia, serif;
+  --font-text: "Figtree", system-ui, sans-serif;
+  --display-weight: 400;
+  --display-tracking: -0.02em;
+  --display-tracking-xl: -0.026em;
+}
+</style>
+<script>document.documentElement.classList.add('m-enter');setTimeout(()=>document.documentElement.classList.add('m-enter-done'),700)</script>
+<script>document.documentElement.classList.add('mo-js');setTimeout(()=>document.documentElement.classList.add('mo-safe'),2500)</script>
+<link rel="modulepreload" href="assets/moments/moments.js">
+<link rel="modulepreload" href="assets/moments/lib.js">
+<link rel="modulepreload" href="assets/moments/pinned-chapters/moment.js">
+<link rel="modulepreload" href="assets/moments/word-highlight/moment.js">
+<style>
+  /* browser surfaces in the page's own colours */
+  ::selection { background: color-mix(in oklab, var(--p-accent) 22%, white); color: var(--p-ink); }
+  html { accent-color: var(--p-accent); caret-color: var(--p-accent); scrollbar-color: color-mix(in oklab, var(--p-ink) 28%, white) transparent; }
+  /* work diagrams and screens sit whole on the light surface inside their frame, never cropped */
+  .frame > .frame__img.is-whole { object-fit: contain; padding: var(--s-6); background: var(--p-surface); }
+  .shot { max-width: 100%; position: relative; border-radius: var(--r-lg); overflow: hidden; background: var(--p-surface); }
+  .shot > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; padding: var(--s-6); }
+  .case-rows .rows__value { color: var(--muted); }
+  .lede { font-size: var(--t-lead); line-height: 1.5; max-width: 52ch; }
+  .tile__media { border: 1px solid color-mix(in oklab, var(--p-ink) 8%, transparent); }
+  #work .tile { --tile-ratio: 1 / 1; }
+  @media (max-width: 639px) { #experience .frame--fill { height: auto; aspect-ratio: 2 / 1; flex: none; } #experience .rows > li > p { display: none; } }
+  .note { font-size: 14px; color: var(--muted); max-width: 70ch; }
+  @media (max-width: 639px) {
+    .shot.fill { min-height: 220px; }
+    .shot > img, .frame > .frame__img.is-whole { padding: var(--s-4); }
+  }
+</style>
+</head>
+<body>
+<!-- type: service (a senior UX designer is hired)
+     deal: hero split, nav nav-mega, close close-type, footer footer-columns (footer-visit dealt again: no door),
+     rhythm space, buttons block, mark arc, grounds none; palette: Dilsher's own navy, white and blue from his PDF portfolio (start.mjs brand);
+     type literata (Literata / Figtree)
+     moments: pinned-chapters in #process, word-highlight in #approach -->
+<header class="nav">
+  <div class="wrap nav__bar">
+    <a class="skip-link" href="#top">Skip to content</a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Dilsher Singh Dhanju</a>
+    <nav class="nav__links" aria-label="Main">
+      <div class="nav__item">
+        <a class="nav__link" href="#work">Work <svg class="chev" viewBox="0 0 12 12" aria-hidden="true"><path d="M3 4.5l3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></a>
+        <div class="nav__menu">
+          <div class="wrap grid">
+            <div class="menu-col span-4">
+              <p class="t-label">Case studies</p>
+              <a href="patient-prime.html">Patient Prime<span>Patient record for critical care</span></a><a href="darden-ikitchen.html">Darden iKitchen<span>Restaurant inventory on iPad</span></a><a href="care.html">CARE<span>Insurance claims rules engine</span></a>
+            </div>
+            <a class="menu-card span-3 start-10" href="#process">
+              <div class="panel"><img class="frame__img" src="img/pp-research.jpg" alt="A research wall of sticky notes grouped by patient problems" loading="lazy"></div>
+              <span class="t-card">How I work</span>
+              <span class="t-small muted">Discover, define, design</span>
+            </a>
+          </div>
+        </div>
+      </div>
+      <div class="nav__item"><a class="nav__link" href="#process">Process</a></div>
+      <div class="nav__item"><a class="nav__link" href="#experience">Experience</a></div>
+    </nav>
+    <div class="nav__actions">
+      <a class="btn btn--primary" href="mailto:shera010@gmail.com?subject=Hello%20Dilsher">Email Dilsher</a>
+    </div>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu">
+      <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+    </button>
+  </div>
+</header>
+
+<main id="top">
+  <section class="hero hero--split" data-enter aria-labelledby="hero-h">
+    <div class="wrap"><div class="hero-text grid hero__grid">
+      <div class="hero__text span-5">
+        <h1 id="hero-h">Senior UX designer for enterprise workflows</h1>
+        <p class="hero__lead">I&rsquo;m Dilsher Singh Dhanju. For over ten years I&rsquo;ve designed healthcare, inventory and insurance systems, from field research and service blueprints to high-fidelity screens.</p>
+        <div class="btn-row"><a class="btn btn--primary" href="mailto:shera010@gmail.com?subject=Hello%20Dilsher">Email Dilsher<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a><a class="btn btn--secondary" href="#work">See the case studies</a></div>
+      </div>
+      <div class="hero__media span-6 start-7">
+        <img src="img/hero-ikitchen.jpg" alt="The iKitchen iPad app for Darden restaurant managers: the sign-in screen over an inventory list" style="--ly-pos: 40% 60%" fetchpriority="high" data-source="client" data-subject="iKitchen iPad app screens">
+        <div class="ly-float">
+          <div class="ly-float__row"><span>Darden iKitchen</span><span>Phase 1 UAT</span></div>
+          <div class="ly-float__title">Counts finished 30 to 45 minutes sooner</div>
+        </div>
+      </div>
+    </div></div>
+  </section>
+
+  <section class="section" id="work" style="--hm: 2" aria-labelledby="work-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="work-h">Case studies of three products</h2>
+        <p>Healthcare, restaurant inventory and insurance claims, each from research to final screens.</p>
+      </div>
+      <div class="grid grid--top">
+          <a class="tile span-4" href="patient-prime.html">
+            <div class="tile__media"><img src="img/pp-collage.jpg" alt="Patient Prime screens: sign-in, patient vitals, care plan and appointment lists" loading="lazy"></div>
+            <div class="tile__head"><h3>Patient Prime</h3></div>
+            <p>Critical-care platform on Salesforce.</p>
+            <p class="tile__facts">Cognizant · Healthcare · Salesforce</p>
+          </a>
+          <a class="tile span-4" href="darden-ikitchen.html">
+            <div class="tile__media"><img src="img/dk-cover.jpg" alt="The Darden logo on a red wall of restaurant photographs" loading="lazy"></div>
+            <div class="tile__head"><h3>Darden iKitchen</h3></div>
+            <p>Offline-first inventory app for iPad.</p>
+            <p class="tile__facts">Darden · Food supply · iOS</p>
+          </a>
+          <a class="tile span-4" href="care.html">
+            <div class="tile__media"><img src="img/cr-cover.jpg" alt="The Apollo Munich logo over isometric CARE portal screens on teal" loading="lazy"></div>
+            <div class="tile__head"><h3>CARE</h3></div>
+            <p>Claims rules engine for Apollo Munich.</p>
+            <p class="tile__facts">Apollo Munich · Insurance · Angular</p>
+          </a>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="process" style="--h: 2; --hm: 2" data-moment="pinned-chapters" aria-labelledby="process-h">
+    <div class="wrap mo-pc__grid">
+      <div class="mo-pc__text">
+        <h2 id="process-h">Three steps on every project</h2>
+        <ol class="mo-pc__steps">
+          <li class="mo-pc__step">
+            <h3>Research with users on site</h3>
+            <p>Stakeholder workshops, interviews and on-site shadowing. On Darden the team watched managers through a full month-end count.</p>
+            <figure class="mo-pc__visual"><img src="img/pp-research.jpg" alt="A research wall of sticky notes grouped under patient problems and pains" width="1301" height="870"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Journey maps and service blueprints</h3>
+            <p>Journey maps, service blueprints, personas and user stories that fix the scope before the first screen.</p>
+            <figure class="mo-pc__visual"><img src="img/dk-persona.jpg" alt="The persona of an Olive Garden restaurant manager with her month-end journey and pain points" width="1320" height="759"></figure>
+          </li>
+          <li class="mo-pc__step">
+            <h3>Wireframes and high-fidelity screens</h3>
+            <p>Sitemaps and wireframes first, then high-fidelity screens and a component system developers can build from.</p>
+            <figure class="mo-pc__visual"><img src="img/dk-wires.jpg" alt="Ten iKitchen wireframes for the inventory count flow" width="2040" height="855"></figure>
+          </li>
+        </ol>
+      </div>
+      <div class="mo-pc__visuals frame"></div>
+    </div>
+  </section>
+
+  <section class="section statement" id="approach" data-moment="word-highlight" aria-labelledby="approach-h">
+    <div class="wrap">
+      <h2 id="approach-h" class="sr-only">My approach</h2>
+      <p class="mo-wh__text">Enterprise software goes wrong when the screen is drawn before the work is understood. I map who does what, in which order and with which data. Then I design <strong>the screen</strong>.</p>
+    </div>
+  </section>
+
+  <section class="section" id="experience" aria-labelledby="experience-h">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="experience-h">Experience and education</h2>
+      </div>
+      <div class="grid grid--top fill">
+        <div class="span-6 stack-6">
+          <ul class="rows case-rows">
+            <li><span class="rows__name">Senior UX designer, Cognizant</span><span class="rows__value">2018 to 2025</span><p>Customer experience strategy and digital transformation work across B2C, B2B and enterprise products.</p></li>
+            <li><span class="rows__name">UX designer, Cognizant</span><span class="rows__value">2016 to 2018</span><p>Research, stakeholder work and accessible interfaces, with the developers who shipped them.</p></li>
+            <li><span class="rows__name">UI/UX designer, Bellurbis</span><span class="rows__value">2015 to 2016</span><p>Usability reviews and end-to-end product improvements with the CTO and product managers.</p></li>
+            <li><span class="rows__name">UI/UX designer, Gamooz</span><span class="rows__value">2014 to 2015</span><p>Flows, sitemaps and prototypes for augmented reality learning apps.</p></li>
+          </ul>
+          <p class="note">Bachelor of Multimedia, Apeejay College of Fine Arts. Certificates in product design and interaction design (IIT) and UX-PM level 3 (UX Alliance). Tools: Figma, Sketch, Axure, Adobe Creative Suite, Framer, InVision, Principle.</p>
+        </div>
+        <div class="frame frame--photo frame--fill span-6 start-7">
+          <img class="frame__img" src="img/dk-shadow-a.jpg" alt="A restaurant manager counting stock on a paper sheet in a walk-in storeroom" loading="lazy" style="object-position: 60% 40%" data-source="client" data-subject="on-site research at a restaurant">
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer closing" id="contact" aria-labelledby="close-h">
+  <div class="wrap">
+    <div class="closing__cta close--type">
+      <div class="section-head">
+        <h2 id="close-h">Email Dilsher about a role</h2>
+        <p>Senior UX roles and contract work on enterprise products.</p>
+      </div>
+      <a class="btn btn--primary btn--xl btn--wide" href="mailto:shera010@gmail.com?subject=Hello%20Dilsher">Email Dilsher<svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+    </div>
+    <div class="closing__links">
+      <div class="grid">
+        <div class="span-4 stack-4">
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="arc" aria-hidden="true"></span>Dilsher Singh Dhanju</a>
+          <p class="footer__lede">Senior UX designer for enterprise products, in Canada.</p>
+        </div>
+        <div class="span-3 start-7 footer__col"><h3>Case studies</h3><ul><li><a href="patient-prime.html">Patient Prime</a></li><li><a href="darden-ikitchen.html">Darden iKitchen</a></li><li><a href="care.html">CARE</a></li></ul></div>
+        <div class="span-3 footer__col"><h3>Profile</h3><ul><li><a href="#process">Process</a></li><li><a href="#experience">Experience</a></li><li><a href="https://www.linkedin.com/in/dilsherdhanju">LinkedIn</a></li><li><a href="mailto:shera010@gmail.com">shera010@gmail.com</a></li></ul></div>
+      </div>
+      <div class="footer__legal">
+        <span>&copy; 2026 Dilsher Singh Dhanju</span>
+      </div>
+    </div>
+  </div>
+</footer>
+<nav class="actionbar" aria-label="Quick actions">
+  <a class="btn btn--primary" href="mailto:shera010@gmail.com?subject=Hello%20Dilsher">Email Dilsher</a>
+</nav>
+<script type="module" src="assets/system.js"></script>
+<script type="module" src="assets/motion/motion.js"></script>
+<script type="module" src="assets/layout/layout.js"></script>
+</body>
+</html>
